@@ -23,7 +23,7 @@ def make_default_data():
     data = {}
     for day in DAYS:
         data[day] = [
-            {"time": "07:30", "activity": "기상 및 세면", "done": False},
+            {"time": "07:30", "activity": "", "done": False},
             {"time": "08:00", "activity": "아침 식사", "done": False},
             {"time": "12:00", "activity": "점심 식사", "done": False},
             {"time": "18:00", "activity": "저녁 식사", "done": False},
