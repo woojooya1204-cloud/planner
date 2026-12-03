@@ -23,10 +23,13 @@ def make_default_data():
     data = {}
     for day in DAYS:
         data[day] = [
-            {"time": "07:30", "activity": "", "done": False},
-            {"time": "08:00", "activity": "아침 식사", "done": False},
+            {"time": "10:00", "activity": "기상", "done": False},
+            {"time": "11:00", "activity": "게임", "done": False},
             {"time": "12:00", "activity": "점심 식사", "done": False},
+            {"time": "13:00", "activity": "편집연습 및 메이플스토리", "done": False},
             {"time": "18:00", "activity": "저녁 식사", "done": False},
+            {"time": "19:00", "activity": "치지직보기+게임", "done": False},
+            {"time": "2:00", "activity": "수면", "done": False},
         ]
     return data
 
