@@ -1,13 +1,14 @@
 {
     "월요일": [
+
         {
-            "time": "07:30",
-            "activity": "기상 및 세면",
+            "time": "10:00",
+            "activity": "기상",
             "done": false
         },
-        {
-            "time": "08:00",
-            "activity": "아침 식사",
+         {
+            "time": "11:00",
+            "activity": "게임",
             "done": false
         },
         
@@ -16,22 +17,37 @@
             "activity": "점심 식사",
             "done": false
         },
+         {
+            "time": "13:00",
+            "activity": "편집 연습 및 메이플스토리",
+            "done": false
+        },
         
         {
             "time": "18:00",
             "activity": "저녁 식사",
             "done": false
         }
-    ],
-    "화요일": [
-        {
-            "time": "07:30",
-            "activity": "기상 및 세면",
+         {
+            "time": "19:00",
+            "activity": "치지직 방송보기+게임",
             "done": false
         },
-        {
-            "time": "08:00",
-            "activity": "아침 식사",
+         {
+            "time": "02:00",
+            "activity": "수면",
+            "done": false
+        },
+    ],
+    "화요일": [
+         {
+            "time": "10:00",
+            "activity": "기상",
+            "done": false
+        },
+         {
+            "time": "11:00",
+            "activity": "게임",
             "done": false
         },
         
@@ -42,63 +58,36 @@
         },
        
         {
+            "time": "13:00",
+            "activity": "편집 연습 및 메이플스토리",
+            "done": false
+        },
+        
+        {
             "time": "18:00",
             "activity": "저녁 식사",
             "done": false
         }
+         {
+            "time": "19:00",
+            "activity": "치지직 방송보기+게임",
+            "done": false
+        },
+         {
+            "time": "02:00",
+            "activity": "수면",
+            "done": false
+        },
     ],
     "수요일": [
         {
-            "time": "07:30",
-            "activity": "기상 및 세면",
+            "time": "10:00",
+            "activity": "기상",
             "done": false
         },
-        {
-            "time": "08:00",
-            "activity": "아침 식사",
-            "done": false
-        },
-       
-        {
-            "time": "12:00",
-            "activity": "점심 식사",
-            "done": false
-        },
-       
-        {
-            "time": "18:00",
-            "activity": "저녁 식사",
-            "done": false
-        }
-    ],
-    "목요일": [
-        {
-            "time": "07:30",
-            "activity": "기상 및 세면",
-            "done": false
-        },
-       
-        {
-            "time": "12:00",
-            "activity": "점심 식사",
-            "done": false
-        },
-       
-        {
-            "time": "18:00",
-            "activity": "저녁 식사",
-            "done": false
-        }
-    ],
-    "금요일": [
-        {
-            "time": "07:30",
-            "activity": "기상 및 세면",
-            "done": false
-        },
-        {
-            "time": "08:00",
-            "activity": "아침 식사",
+         {
+            "time": "11:00",
+            "activity": "게임",
             "done": false
         },
         
@@ -109,20 +98,116 @@
         },
        
         {
+            "time": "13:00",
+            "activity": "편집 연습 및 메이플스토리",
+            "done": false
+        },
+        
+        {
             "time": "18:00",
             "activity": "저녁 식사",
             "done": false
         }
+         {
+            "time": "19:00",
+            "activity": "치지직 방송보기+게임",
+            "done": false
+        },
+         {
+            "time": "02:00",
+            "activity": "수면",
+            "done": false
+        },
+    ],
+    "목요일": [
+       {
+            "time": "10:00",
+            "activity": "기상",
+            "done": false
+        },
+         {
+            "time": "11:00",
+            "activity": "게임",
+            "done": false
+        },
+        
+        {
+            "time": "12:00",
+            "activity": "점심 식사",
+            "done": false
+        },
+       
+        {
+            "time": "13:00",
+            "activity": "편집 연습 및 메이플스토리",
+            "done": false
+        },
+        
+        {
+            "time": "18:00",
+            "activity": "저녁 식사",
+            "done": false
+        }
+         {
+            "time": "19:00",
+            "activity": "치지직 방송보기+게임",
+            "done": false
+        },
+         {
+            "time": "02:00",
+            "activity": "수면",
+            "done": false
+        },
+    ],
+    "금요일": [
+       {
+            "time": "10:00",
+            "activity": "기상",
+            "done": false
+        },
+         {
+            "time": "11:00",
+            "activity": "게임",
+            "done": false
+        },
+        
+        {
+            "time": "12:00",
+            "activity": "점심 식사",
+            "done": false
+        },
+       
+        {
+            "time": "13:00",
+            "activity": "편집 연습 및 메이플스토리",
+            "done": false
+        },
+        
+        {
+            "time": "18:00",
+            "activity": "저녁 식사",
+            "done": false
+        }
+         {
+            "time": "19:00",
+            "activity": "치지직 방송보기+게임",
+            "done": false
+        },
+         {
+            "time": "02:00",
+            "activity": "수면",
+            "done": false
+        },
     ],
     "토요일": [
         {
-            "time": "07:30",
-            "activity": "기상 및 세면",
+            "time": "10:00",
+            "activity": "기상",
             "done": false
         },
-        {
-            "time": "08:00",
-            "activity": "아침 식사",
+         {
+            "time": "11:00",
+            "activity": "게임",
             "done": false
         },
         
@@ -133,23 +218,39 @@
         },
        
         {
+            "time": "13:00",
+            "activity": "편집 연습 및 메이플스토리",
+            "done": false
+        },
+        
+        {
             "time": "18:00",
             "activity": "저녁 식사",
             "done": false
         }
+         {
+            "time": "19:00",
+            "activity": "치지직 방송보기+게임",
+            "done": false
+        },
+         {
+            "time": "02:00",
+            "activity": "수면",
+            "done": false
+        },
     ],
     "일요일": [
         {
-            "time": "07:30",
-            "activity": "기상 및 세면",
+            "time": "10:00",
+            "activity": "기상",
             "done": false
         },
-        {
-            "time": "08:00",
-            "activity": "아침 식사",
+         {
+            "time": "11:00",
+            "activity": "게임",
             "done": false
         },
-       
+        
         {
             "time": "12:00",
             "activity": "점심 식사",
@@ -157,9 +258,25 @@
         },
        
         {
+            "time": "13:00",
+            "activity": "편집 연습 및 메이플스토리",
+            "done": false
+        },
+        
+        {
             "time": "18:00",
             "activity": "저녁 식사",
             "done": false
         }
+         {
+            "time": "19:00",
+            "activity": "치지직 방송보기+게임",
+            "done": false
+        },
+         {
+            "time": "02:00",
+            "activity": "수면",
+            "done": false
+        },
     ]
 }
